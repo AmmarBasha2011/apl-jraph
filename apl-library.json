@@ -2,7 +2,7 @@
   "name": "jraph",
   "package": "jraph",
   "version": "1.0.0",
-  "title": "مكتبة jraph — مكتبة docs للغة APL للغة APL",
+  "title": "مكتبة jraph للغة APL",
   "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
   "entry": "jraph_funcs.py",
   "license": "PSF-2.0",
